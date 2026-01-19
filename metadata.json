@@ -1,0 +1,8 @@
+{
+  "name": "Hanuman Fitness Gym",
+  "description": "A premium fitness application inspired by Lord Hanuman's strength, featuring expert training plans and a Gemini-powered fitness assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
